@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Feedback Management System | Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <nav class="nav">
+      <div class="brand">
+        <img class="brand-logo" src="amazon-logo-amazon-icon-free-free-vector.jpg" alt="Amazon logo" />
+        <span>CFMS</span>
+      </div>
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="customer-experience.html">Customer Experience</a></li>
+        <li><a href="product-feedback.html">Product Feedback</a></li>
+        <li><a href="view.html">View Feedback</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Customer Feedback Management System</h1>
+        <p>
+          Collecting product feedback helps teams learn what customers love, fix what they don’t,
+          and build better experiences faster. Share insights, track trends, and turn feedback into action.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="submit.html">Submit Feedback</a>
+          <a class="btn ghost" href="view.html">View Feedback</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="metric">
+          <span class="metric-label">Total Feedback</span>
+          <span class="metric-value" id="homeTotal">0</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Top Rated Product</span>
+          <span class="metric-value" id="homeTop">Loading…</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Overall Avg Rating</span>
+          <span class="metric-value" id="homeAvg">0.0</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="section-heading">
+        <h2>Feedback Forms</h2>
+        <p>Select the form you want to complete. Each opens on its own page.</p>
+      </div>
+      <div class="form-links">
+        <a class="form-card" href="customer-experience.html">
+          <h3>Customer Experience Form</h3>
+          <p>Tell us how your end-to-end experience felt.</p>
+          <span class="form-link">Open Form</span>
+        </a>
+        <a class="form-card" href="product-feedback.html">
+          <h3>Product Feedback Form</h3>
+          <p>Share what you love and what you want improved.</p>
+          <span class="form-link">Open Form</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <h2>Previous Feedback</h2>
+        <p>Here are the latest 3 feedback entries from customers.</p>
+      </div>
+      <div id="homeFeedbackList" class="feedback-list"></div>
+    </section>
+
+    <section class="feature-grid">
+      <article class="feature">
+        <h3>Simple Submission</h3>
+        <p>Quickly capture feedback with a clean, guided form and star ratings.</p>
+      </article>
+      <article class="feature">
+        <h3>Smart Filtering</h3>
+        <p>Filter feedback by product category or rating to surface key insights.</p>
+      </article>
+      <article class="feature">
+        <h3>Actionable Dashboard</h3>
+        <p>See totals and average ratings to track product health at a glance.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Customer Feedback Management System © 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

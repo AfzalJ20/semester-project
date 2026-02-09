@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Feedback Management System | View</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="view">
+  <header class="site-header compact">
+    <nav class="nav">
+      <div class="brand">
+        <img class="brand-logo" src="amazon-logo.jpg" alt="Amazon logo" />
+        <span>CFMS</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="customer-experience.html">Customer Experience</a></li>
+        <li><a href="product-feedback.html">Product Feedback</a></li>
+        <li><a href="submit.html">Submit Feedback</a></li>
+        <li><a class="active" href="view.html">View Feedback</a></li>
+      </ul>
+    </nav>
+    <div class="page-title">
+      <h1>View Feedback</h1>
+      <p>Track customer sentiment and product performance in one place.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="dashboard">
+      <div class="dashboard-card">
+        <span class="dash-label">Total Feedback</span>
+        <span class="dash-value" id="totalFeedback">0</span>
+      </div>
+      <div class="dashboard-card">
+        <span class="dash-label">Average Rating</span>
+        <span class="dash-value" id="overallAvg">0.0</span>
+      </div>
+      <div class="dashboard-card">
+        <span class="dash-label">Top Product</span>
+        <span class="dash-value" id="topProduct">Loading…</span>
+      </div>
+    </section>
+
+    <section class="filters card">
+      <div class="filter-group">
+        <label for="filterCategory">Filter by Category</label>
+        <select id="filterCategory">
+          <option value="all">All Categories</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filterRating">Filter by Rating</label>
+        <select id="filterRating">
+          <option value="all">All Ratings</option>
+          <option value="4">4 stars & above</option>
+          <option value="3">3 stars & above</option>
+          <option value="2">2 stars & above</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Average Rating by Product</h2>
+      <div id="averageList" class="average-list"></div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Feedback Entries</h2>
+      <div id="feedbackList" class="feedback-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Customer Feedback Management System © 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

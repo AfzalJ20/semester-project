@@ -1,0 +1,92 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Feedback Management System | Submit</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="submit">
+  <header class="site-header compact">
+    <nav class="nav">
+      <div class="brand">
+        <img class="brand-logo" src="amazon-logo.jpg" alt="Amazon logo" />
+        <span>CFMS</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="customer-experience.html">Customer Experience</a></li>
+        <li><a href="product-feedback.html">Product Feedback</a></li>
+        <li><a class="active" href="submit.html">Submit Feedback</a></li>
+        <li><a href="view.html">View Feedback</a></li>
+      </ul>
+    </nav>
+    <div class="page-title">
+      <h1>Submit Feedback</h1>
+      <p>Tell us what you think about your product experience.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <form id="feedbackForm" novalidate>
+        <div class="form-row">
+          <label for="productName">Product Name</label>
+          <select id="productName" required>
+            <option value="">Select a product</option>
+            <option>Nova Headphones</option>
+            <option>Echo Smartwatch</option>
+            <option>Pulse Fitness Band</option>
+            <option>Aura Bluetooth Speaker</option>
+          </select>
+          <small class="error" data-error="productName"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="productCategory">Product Category</label>
+          <select id="productCategory" required>
+            <option value="">Select a category</option>
+            <option>Audio</option>
+            <option>Wearables</option>
+            <option>Fitness</option>
+            <option>Smart Home</option>
+          </select>
+          <small class="error" data-error="productCategory"></small>
+        </div>
+
+        <div class="form-row">
+          <label>Rating</label>
+          <div class="rating-input" id="ratingInput">
+            <input type="radio" name="rating" id="rate5" value="5" />
+            <label for="rate5" title="5 stars">★</label>
+            <input type="radio" name="rating" id="rate4" value="4" />
+            <label for="rate4" title="4 stars">★</label>
+            <input type="radio" name="rating" id="rate3" value="3" />
+            <label for="rate3" title="3 stars">★</label>
+            <input type="radio" name="rating" id="rate2" value="2" />
+            <label for="rate2" title="2 stars">★</label>
+            <input type="radio" name="rating" id="rate1" value="1" />
+            <label for="rate1" title="1 star">★</label>
+          </div>
+          <small class="error" data-error="rating"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="comment">Comment</label>
+          <textarea id="comment" rows="4" placeholder="Share your experience..." required></textarea>
+          <small class="error" data-error="comment"></small>
+        </div>
+
+        <button class="btn primary" type="submit">Submit Feedback</button>
+        <p class="success" id="successMessage" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Customer Feedback Management System © 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
